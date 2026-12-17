@@ -1,5 +1,9 @@
 <a href="https://meysamrajabi95.github.io/">
   <picture>
+    <source media="(max-width: 660px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/wake-mobile-dark.png">
+    <source media="(max-width: 660px) and (prefers-reduced-motion: reduce)" srcset="./assets/wake-mobile-light.png">
+    <source media="(max-width: 660px) and (prefers-color-scheme: dark)" srcset="./assets/wake-mobile-dark.webp">
+    <source media="(max-width: 660px)" srcset="./assets/wake-mobile-light.webp">
     <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/wake-dark.png">
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/wake-light.png">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/wake-dark.webp">
@@ -19,7 +23,7 @@ At one flow speed, the patches reduced a flexible cylinder’s cross-flow vibrat
 **[How far apart are two cylinders?](https://meysamrajabi95.github.io/research/flow-sensing/#sensing-example-title)**<br>
 In three-dimensional simulations, we estimated the gap between two stationary cylinders using pressure at just four points on one cylinder.
 
-[Website](https://meysamrajabi95.github.io/) · [Publications](https://meysamrajabi95.github.io/publications/) · [Google Scholar](https://scholar.google.com/citations?user=jcjB-MEAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0001-6829-0364) · [Email](mailto:meysam@hawaii.edu)
+[Website](https://meysamrajabi95.github.io/) · [Publications](https://meysamrajabi95.github.io/publications/) · [Google Scholar](https://scholar.google.com/citations?user=jcjB-MEAAAAJ&hl=en) · [Email](mailto:meysam@hawaii.edu)
 
 <details>
 <summary>About the wake animation</summary>
