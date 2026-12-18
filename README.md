@@ -7,7 +7,7 @@
     <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/wake-dark.png">
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/wake-light.png">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/wake-dark.webp">
-    <img src="./assets/wake-light.webp" width="100%" alt="Meysam Rajabi, Ocean and Resources Engineering. Alternating vortices form in the wake of a circular cylinder.">
+
   </picture>
 </a>
 
