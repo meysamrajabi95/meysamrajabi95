@@ -1,13 +1,13 @@
 <a href="https://meysamrajabi95.github.io/">
   <picture>
-    <source media="(max-width: 660px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/wake-mobile-dark.png">
-    <source media="(max-width: 660px) and (prefers-reduced-motion: reduce)" srcset="./assets/wake-mobile-light.png">
-    <source media="(max-width: 660px) and (prefers-color-scheme: dark)" srcset="./assets/wake-mobile-dark.webp">
-    <source media="(max-width: 660px)" srcset="./assets/wake-mobile-light.webp">
-    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/wake-dark.png">
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/wake-light.png">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/wake-dark.webp">
-
+    <source media="(max-width: 660px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/flow-mobile-dark.png">
+    <source media="(max-width: 660px) and (prefers-reduced-motion: reduce)" srcset="./assets/flow-mobile-light.png">
+    <source media="(max-width: 660px) and (prefers-color-scheme: dark)" srcset="./assets/flow-mobile-dark.webp">
+    <source media="(max-width: 660px)" srcset="./assets/flow-mobile-light.webp">
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/flow-dark.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/flow-light.png">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/flow-dark.webp">
+    <img src="./assets/flow-light.webp" width="100%" alt="Alternating vortices in the wake of a circular cylinder.">
   </picture>
 </a>
 
